@@ -1,0 +1,17 @@
+# Django static build folder
+staticfiles/
+
+# Virtual environment
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# SQLite database
+db.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
